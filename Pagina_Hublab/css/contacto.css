@@ -1,0 +1,87 @@
+.contacto{
+  padding: 90px 0;
+  background: #fff;
+}
+
+.contacto-title{
+  text-align: center;
+  font-size: 40px;
+  font-weight: 700;
+  margin-bottom: 10px;
+  color: #0b1220;
+  font-family: "Space Grotesk", sans-serif;
+}
+
+.contacto-subtitle{
+  text-align: center;
+  font-size: 15px;
+  color: #6b7280;
+  margin-bottom: 45px;
+  font-family: "Space Grotesk", sans-serif;
+}
+
+.contacto-grid{
+  display: grid;
+  grid-template-columns: 1fr 1.35fr;
+  gap: 45px;
+  align-items: start;
+}
+
+.contacto-info{
+  display: grid;
+  gap: 22px;
+}
+
+.info-item{
+  display: flex;
+  gap: 14px;
+  align-items: flex-start;
+}
+
+.info-icon{
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #0066ff, #00d2d3);
+  display: grid;
+  place-items: center;
+  color: #fff;
+  font-size: 18px;
+  box-shadow: 0 10px 18px rgba(0,0,0,0.10);
+  flex: 0 0 44px;
+}
+
+.info-item h4{
+  margin: 2px 0 6px;
+  font-size: 14px;
+  font-weight: 700;
+  color: #0b1220;
+}
+
+.info-item p{
+  margin: 0;
+  line-height: 1.55;
+  color: #6b7280;
+  font-size: 14px;
+}
+
+.contacto-form{
+  background: #ffffff;
+  border-radius: 18px;
+  padding: 26px;
+  box-shadow: 0 18px 45px rgba(0,0,0,0.10);
+  border: 1px solid #eef2f7;
+  max-width: 550px;  
+}
+
+.form-title{
+  margin: 0 0 16px;
+  font-size: 16px;
+  font-weight: 700;
+  color: #0b1220;
+}
+
+/* responsive */
+@media (max-width: 900px){
+  .contacto-grid{ grid-template-columns: 1fr; }
+}

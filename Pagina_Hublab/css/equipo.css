@@ -1,0 +1,78 @@
+
+.equipo-grid{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 2.5rem;
+    align-items: stretch;
+}
+
+.section-equipo{
+    padding: 80px 0;
+    text-align: center;
+}
+
+.section-title{
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+    text-align: center;
+    color: #1a1a1a;
+}
+
+.section-subtitle{
+    font-family: 'Space Grotesk', sans-serif;
+    font-weight: 400; /* Regular */
+    font-size: 16px;
+    color: #64748b;
+    margin-bottom: 40px;
+}
+
+.equipo-card{
+    background: linear-gradient(135deg, rgba(0, 210, 211, 0.05) 0%, rgba(0, 102, 255, 0.05) 100%);
+    border-radius: 12px;
+    padding: 2rem;
+    text-align: center;
+    transition: all 0.3s ease;
+    border: 1px solid rgba(0, 210, 211, 0.1);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.equipo-icon{
+ width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #0066ff, #00d2d3);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 16px;
+}
+.equipo-icon span{
+    font-size: 34px;
+}
+
+.equipo-card h3{
+    font-size: 1.3rem;
+    color: #1a1a1a;
+    margin-bottom: 0.3rem;
+}
+.equipo-card:hover{
+    transform: translateY(-5px); 
+    border-color: #00d2d3;
+    box-shadow: 0 18px 35px rgba(0,210,211,0.35);
+}
+
+.rol{
+    color: #00d2d3;
+    font-size: 0.9rem;
+    margin-bottom: 1rem;
+}
+
+.bio{
+    color: #666;
+    font-size: 0.95rem;
+    line-height: 1.6;
+}

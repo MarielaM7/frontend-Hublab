@@ -1,0 +1,120 @@
+/* SECCIÓN ¿Qué es HubLab? */
+.sobre{
+  background:linear-gradient(135deg, rgba(0, 102, 255, 0.03) 0%, rgba(0, 210, 211, 0.03) 100%);
+  padding: 70px 0;
+}
+
+.sobre-h2{
+  text-align: center;
+  font-family:'Space Grotesk', sans-serif;
+  margin: 0 0 30px;
+  color: #111;
+  font-size: 2.5rem;
+    font-weight: 700;
+}
+
+.sobre-grid{
+  display: grid;
+  grid-template-columns: 1.25fr 0.95fr;
+  gap: 34px;
+  align-items: start;
+}
+
+
+.sobre-kicker{
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #0066ff;
+  font-family:'Space Grotesk', sans-serif;
+  margin-bottom: 10px;
+  font-weight: 700;
+}
+
+.sobre-icon{
+  width: 34px;
+  height: 34px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+}
+
+.sobre-text{
+  margin: 0 0 22px;
+  max-width: 520px;
+  color: #555;
+  line-height: 1.7;
+  font-size: 14.5px;
+  font-family:'Space Grotesk', sans-serif;
+}
+
+.sobre-cards{
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+
+.sobre-card{
+  min-height: 320px;
+    border-radius: 12px;
+    padding: 2rem;
+    text-align: center;
+    transition: all 0.3s ease;
+    border: 1px solid rgba(0, 210, 211, 0.1);
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    border-top: 3px solid #00d2d3;
+}
+
+.sobre-card .card-icon{
+  width: 46px;
+  height: 46px;
+  margin: 0 auto 10px;
+  display: grid;
+  place-items: center;
+  font-size: 34px;
+}
+
+
+.sobre-card h3{
+margin-top: 6px;
+  margin-bottom: 6px;
+  color:#0066ff;
+  
+}
+
+.sobre-card p{
+  margin: 8px 0 0;
+  font-size: 0.9rem;
+  color: #666;
+  line-height: 1.5;
+}
+
+.innovar-box{
+  height: 265px;
+  border-radius: 16px;
+  display: grid;
+  place-items: center;
+  background:
+    radial-gradient(circle at 30% 30%, rgba(0, 210, 211, 0.22), transparent 55%),
+    radial-gradient(circle at 70% 40%, rgba(0, 102, 255, 0.16), transparent 55%),
+    linear-gradient(180deg, #e9f7ff, #dff2ff);
+  border: 1px solid rgba(0,0,0,0.06);
+  box-shadow: 0 14px 34px rgba(0,0,0,0.07);
+}
+
+.innovar-box span{
+  font-size: 40px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  color:#0066ff ;
+}
+
+/* responsive */
+@media (max-width: 980px){
+  .sobre-grid{ grid-template-columns: 1fr; }
+  .sobre-cards{ grid-template-columns: 1fr; }
+  .innovar-box{ height: 220px; }
+  .sobre-h2{ font-size: 34px; }
+}

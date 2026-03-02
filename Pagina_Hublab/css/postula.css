@@ -1,0 +1,146 @@
+.section-postula{
+  background: linear-gradient(135deg, #0066ff, #00d2d3);
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.section-titlep{
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  color: #ffffff;
+  font-family:"Space Grotesk", sans-serif;
+}
+
+.section-subtitlep{
+  margin-bottom: 3rem;
+  color: #ffffff;
+}
+
+/* cards */
+.postula-cards{
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+  max-width: 1100px;
+  margin: 0 auto 28px;
+}
+
+.postula-card{
+  text-align:center;
+  margin-bottom:15px;
+  padding: 25px;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.14);
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  backdrop-filter: blur(10px);
+  color: #ffffff;
+  box-shadow: 0 10px 24px rgba(0,0,0,0.18);
+  transition: all 0.3s ease;
+}
+
+.postula-card:hover{
+  transform:translateY(-10px);
+  box-shadow:0 14px 34px rgba(0,0,0,.10);
+}
+
+.postula-icon{
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+.postula-card h3{
+  margin: 0 0 8px;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.postula-card p{
+  margin: 0;
+  line-height: 1.55;
+}
+
+/* Form */
+.form-card{
+  background: #ffffff;
+  max-width: 520px;
+  margin: 32px auto 0;
+  padding: 30px;
+  border-radius: 18px;
+  box-shadow: 0 18px 45px rgba(0,0,0,0.22);
+  text-align: left;
+}
+
+.form-group{
+  margin-bottom: 14px;
+}
+
+.form-group label{
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 600;
+  font-size: 14px;
+  color: #0b1220;
+}
+
+.form-group input,
+.form-group textarea{
+  width: 100%;
+  padding: 12px 14px;
+  border-radius: 12px;
+  border: 1px solid #e5e7eb;
+  background: #f9fafb;
+  box-sizing: border-box;
+  font-family: "Space Grotesk", sans-serif;
+  font-size: 14px;
+  color: #0b1220;
+  outline: none;
+  transition: box-shadow 160ms ease, border-color 160ms ease;
+}
+
+.form-group input:focus,
+.form-group textarea:focus{
+  border-color: rgba(0, 102, 255, 0.6);
+  background: #ffffff;
+  box-shadow: 0 0 0 4px rgba(0, 102, 255, 0.14);
+}
+
+.btn-enviar{
+  width: 100%;
+  padding: 14px;
+  border: none;
+  border-radius: 12px;
+  background: linear-gradient(90deg, #0066ff, #00d2d3);
+  color: #ffffff;
+  font-weight: 700;
+  cursor: pointer;
+  font-family: "Space Grotesk", sans-serif;
+  font-size: 15px;
+  transition: all 0.3s ease;
+}
+
+.btn-enviar:hover{
+  transform: translateY(-2px);
+  box-shadow: 0 18px 35px rgba(0,210,211,0.35);
+}
+
+.form-error{
+  display: block;
+  min-height: 16px;
+  font-size: 12px;
+  margin-top: 6px;
+  color: #dc2626;
+}
+
+.form-status{
+  margin-top: 10px;
+  font-size: 13px;
+  color: #111827;
+}
+
+/* Responsive */
+@media (max-width: 900px){
+  .postula-cards{
+    grid-template-columns: 1fr;
+  }
+}

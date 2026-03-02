@@ -1,0 +1,233 @@
+
+body{
+  margin: 0;
+  font-family: 'Space Grotesk', sans-serif;
+  color: #111;
+  padding-top: 90px;
+}
+
+/* contenedor */
+.container{
+  width: min(1400px, 92%);
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+section{ scroll-margin-top: 92px; }
+
+.section{
+  padding: 70px 0;
+  background: #ffffff;
+}
+
+.section--alt{
+  background: #f5fbff;
+}
+
+.section-title{
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 2rem;
+}
+
+.section-subtitle{
+  margin: 0;
+  text-align: center;
+  color: #666;
+}
+
+/* NAVBAR */
+.header{
+  background: white;
+  border-bottom: 1px solid #eee;
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 1000;
+}
+
+
+.nav{
+  padding-top: 18px;
+  padding-bottom: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo-container{
+   display: flex;       
+   align-items: center;  
+   gap: 10px;             
+}
+
+.logo-hublab{
+  height:70px;
+  width:auto ;
+}
+
+.texto{
+  font-size:30px;
+  font-weight:bold;
+  font-family:'Space Grotesk', sans-serif;
+}
+
+.menu{
+  list-style:none;
+  display:flex;
+  gap:18px; 
+  margin-left:auto;  
+  margin-right:22px;        
+}
+
+.menu a{
+  text-decoration: none;
+  color: #333;
+  font-size: 16px;
+}
+
+.menu a:hover{
+  color: #00d2d3;
+}
+
+.btn-postula{
+  background:linear-gradient(to right, #00d2d3,#0066ff);;
+  color: white;
+  text-decoration: none;
+  padding: 10px 18px;
+  border-radius: 10px;
+  font-weight: bold;
+  font-size: 14px;
+  margin-left: 18px;
+  transition: all 0.3s ease;
+}
+
+.btn-postula:hover{
+  transform: translateY(-5px); 
+  border-color: #00d2d3;
+  box-shadow: 0 18px 35px rgba(0,210,211,0.35);
+}
+
+/* HERO */
+.hero{
+  min-height: 80vh;
+  background: #f5fbff;
+  display: flex;
+  align-items: center;
+  background:
+    radial-gradient(circle at 70% 20%, rgba(0, 210, 211, 0.18), transparent 45%),
+    radial-gradient(circle at 25% 35%, rgba(0, 102, 255, 0.14), transparent 50%),
+    linear-gradient(to bottom, #ffffff 0%, #f5fbff 60%, #ffffff 100%);
+}
+
+.hero-content{
+  text-align: center;
+}
+
+.title{
+  font-size: 56px;
+  margin: 0;
+  line-height: 1.05;
+}
+
+.celeste{ color: #00d2d3; }
+.azul{ color: #0066ff; }
+
+.subtitle{
+  max-width: 750px;
+  margin: 18px auto 0;
+  color: #555;
+  line-height: 1.6;
+  font-size: 16px;
+}
+
+.buttons{
+  margin-top: 32px;
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+}
+
+/* Botones hero */
+.btn-main{
+  background: linear-gradient(90deg, #00d2d3,#0066ff);
+  color: white;
+  text-decoration: none;
+  padding: 12px 20px;
+  border-radius: 12px;
+  font-weight: bold;
+  transition: all 0.3s ease;
+}
+
+.btn-main:hover{
+   transform: translateY(-5px);
+    border-color: #00d2d3;
+    box-shadow: 0 18px 35px rgba(0,210,211,0.35);
+}
+
+.btn-outline{
+  background: white;
+  color: #0066ff;
+  text-decoration: none;
+  padding: 12px 20px;
+  border-radius: 12px;
+  border: 2px solid #0066ff;
+  font-weight: bold;
+}
+/* necesita movimiento*/
+
+.footer{
+  width: 100%;
+  background: #111111;
+  color: white;
+}
+
+.footer-container{
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.footer-Text{
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 20px;
+  font-family:'Space Grotesk', sans-serif;
+}
+
+.footer-nav{
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin-bottom: 25px;
+}
+
+.footer-nav a{
+  color: #00c2c7;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.footer-nav a:hover{
+  color:white;
+}
+
+.footer-divider{
+  height: 1px;
+  background: rgba(255,255,255,0.1);
+  margin: 20px auto;
+  max-width: 900px;
+}
+
+.footer-bottom{
+  font-size: 13px;
+  color: rgba(255,255,255,0.6);
+}
+
+/* simple para celular */
+@media (max-width: 860px){
+  .menu{ display:none; }
+  .title{ font-size: 40px; }
+}
